@@ -5,7 +5,7 @@ Single-page Next.js 15 (App Router) table converter app: paste/upload tabular da
 ## Commands
 
 - `pnpm dev` — dev server
-- `pnpm lint` — eslint 9 + eslint-config-next (flat config in `eslint.config.mjs`, built with FlatCompat). Passes with 0 errors; 3 warnings remain in shadcn-generated files (`components/ui/chart.tsx`, `use-toast.ts` x2) — leave them.
+- `pnpm lint` — eslint 9 + eslint-config-next (flat config in `eslint.config.mjs`, built with FlatCompat). Passes with 0 errors, 0 warnings.
 - `pnpm exec tsc --noEmit` — typecheck. `pnpm build` also typechecks now (`typescript.ignoreBuildErrors` was removed from `next.config.mjs`), but tsc is faster for iteration.
 
 ## Toolchain
